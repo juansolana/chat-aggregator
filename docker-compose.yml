@@ -1,0 +1,16 @@
+services:
+  chat-aggregator:
+    build: .
+    # If you'd rather not build on the device, push an image somewhere and use:
+    #   image: yourname/unified-chat-aggregator:latest
+    container_name: chat-aggregator
+    restart: unless-stopped
+    ports:
+      - "3000:3000"          # pick a free host port on Umbrel if 3000 is taken
+    environment:
+      # --- fill these in ---
+      TWITCH_CHANNEL: "fazebanks"
+      KICK_CHATROOM_ID: ""   # the chatroom id you looked up (Cloudflare blocks name lookups on a server)
+      # KICK_PUSHER_KEY: ""  # only if Kick rotates its key again
+      PORT: "3000"
+    # No volumes — the app keeps no persistent state.

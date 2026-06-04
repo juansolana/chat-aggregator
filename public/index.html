@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unified Chat — Twitch · X · Kick</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,900&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main class="app">
+    <header class="masthead">
+      <div class="brand">
+        <h1>Market Bubble&nbsp;Chat</h1>
+        <span class="tag">$10,000 VIBE CODE CHALLENGE</span>
+      </div>
+      <div class="link" id="conn">
+        <span class="dot" id="conn-dot"></span>
+        <span id="conn-text">connecting…</span>
+      </div>
+    </header>
+
+    <section class="rail" id="rail">
+      <button class="src src-twitch on" data-source="twitch" type="button">
+        <span class="ic" data-ic="twitch"></span>
+        <span class="name">Twitch</span>
+        <span class="live"></span>
+        <span class="count" data-count="twitch">0</span>
+      </button>
+      <button class="src src-x on" data-source="x" type="button">
+        <span class="ic" data-ic="x"></span>
+        <span class="name">X</span>
+        <span class="live"></span>
+        <span class="count" data-count="x">0</span>
+      </button>
+      <button class="src src-kick on" data-source="kick" type="button">
+        <span class="ic" data-ic="kick"></span>
+        <span class="name">Kick</span>
+        <span class="live"></span>
+        <span class="count" data-count="kick">0</span>
+      </button>
+      <div class="rate">
+        <span id="rate-num">0</span><span class="rate-unit">msg / min</span>
+      </div>
+    </section>
+
+    <section class="feed-wrap">
+      <div class="feed" id="feed"></div>
+      <button class="jump" id="jump" type="button" hidden>
+        <span id="jump-count">0</span> new ↓
+      </button>
+    </section>
+
+    <footer class="foot">
+      <span>Twitch &amp; Kick are live · X feed is simulated</span>
+    </footer>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
